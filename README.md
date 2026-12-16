@@ -2,9 +2,13 @@
 
 A lightweight logistics operations dashboard built with React and TypeScript to help logistics coordinators monitor shipments, identify potential delivery risks, and manage shipment workflows.
 
+## Live Demo
+
+🚀 **[View RoutePulse](https://routepulse-nine.vercel.app/)**
+
 ## Overview
 
-RoutePulse is a shipment monitoring workspace designed to give logistics operations teams a centralized view of their shipment activities.
+RoutePulse is a logistics operations dashboard designed to help logistics coordinators monitor shipments, identify delivery risks, and manage shipment workflows.
 
 The application provides an overview of shipment distribution, delivery progress, operational risks, and individual shipment details. It allows users to search and filter shipments, investigate shipment information, and update shipment statuses.
 
