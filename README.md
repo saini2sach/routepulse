@@ -8,8 +8,6 @@ RoutePulse is a shipment monitoring workspace designed to give logistics operati
 
 The application provides an overview of shipment distribution, delivery progress, operational risks, and individual shipment details. It allows users to search and filter shipments, investigate shipment information, and update shipment statuses.
 
-This project was developed as part of the Frontend Engineer Technical Exercise.
-
 ## Problem Statement
 
 Logistics operations teams often manage shipments across multiple carriers, routes, and delivery destinations.
